@@ -1,0 +1,23 @@
+﻿  Source.cpp
+D:\Coding\OOP\lab6.1\lab6.1\Array.h(25,41): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Source.cpp')
+  
+D:\Coding\OOP\lab6.1\lab6.1\Array.h(26,25): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Source.cpp')
+  
+D:\Coding\OOP\lab6.1\lab6.1\Array.h(27,54): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Source.cpp')
+  
+D:\Coding\OOP\lab6.1\lab6.1\Array.h(28,56): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Source.cpp')
+  
+D:\Coding\OOP\lab6.1\lab6.1\Array.h(42,36): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Source.cpp')
+  
+D:\Coding\OOP\lab6.1\lab6.1\Array.h(45,37): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Source.cpp')
+  
+D:\Coding\OOP\lab6.1\lab6.1\Array.h(46,49): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file 'Source.cpp')
+  
+  lab6.1.vcxproj -> D:\Coding\OOP\lab6.1\x64\Debug\lab6.1.exe
